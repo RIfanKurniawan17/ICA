@@ -6,7 +6,7 @@ const momentsData = [
     date: "18 September 2024",
     description:
       "Hari pertama kami di Informatika A24. Penuh semangat dan harapan baru!",
-    image: "foto/momen2.jpg",
+    image: "momen/momen2.jpg",
   },
   {
     id: 2,
@@ -14,7 +14,7 @@ const momentsData = [
     date: "04 November 2024",
     description:
       "Sesi Mata Kuliah Algoritma Pemrograman bersama Bapak Yon Hokage. Kage Bunshin No Jutstu!!!",
-    image: "foto/momen3.jpg",
+    image: "momen/momen3.jpg",
   },
 
   {
@@ -23,46 +23,23 @@ const momentsData = [
     date: "5 Desember 2024",
     description:
       "Praktikum Program Design Method bersama kakak asprak, sesi foto modul terakhir! .",
-    image: "foto/momen5.jpg",
+    image: "momen/momen5.jpg",
   },
   {
     id: 4,
     title: "Praktikum Programming Algoritm",
     date: "24 Desember 2024",
     description: "Final Projek + Laporan Akhir praktikum Programming Algoritm, new jurney has begin!",
-    image: "foto/momen4.jpg",
+    image: "momen/momen4.jpg",
   },
   {
     id: 5,
     title: "Bukber With Hokage",
     date: "13 Maret 2025",
     description: "Acara bukber kelas Informatic A24 bersama bapak Yon Hokage, Nostalgia Nich!!",
-    image: "foto/momen6.jpg",
+    image: "momen/momen6.jpg",
   },
-  {
-    id: 6,
-    title: "Presentasi Project",
-    date: "1 Desember 2024",
-    description:
-      "Presentasi project akhir semester. Hasil kerja keras kami semua!",
-    image: "https://via.placeholder.com/400x250/764ba2/ffffff?text=Presentasi",
-  },
-  {
-    id: 7,
-    title: "Meledak Bersama",
-    date: "2 Desember 2024",
-    description:
-      "Presentasi project akhir semester. Hasil kerja keras kami semua!",
-    image: "https://via.placeholder.com/400x250/764ba2/ffffff?text=Presentasi",
-  },
-  {
-    id: 8,
-    title: "Meledak Sendiri",
-    date: "3 Desember 2024",
-    description:
-      "Presentasi project akhir semester. Hasil kerja keras kami semua!",
-    image: "https://via.placeholder.com/400x250/764ba2/ffffff?text=Presentasi",
-  },
+ 
 ];
 
 // Data mahasiswa
