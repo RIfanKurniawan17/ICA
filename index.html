@@ -58,18 +58,20 @@
           Moment
         </div>
 
-        <div class="menu-item">
-          <svg
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-          >
-            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
-            <polyline points="22 4 12 14.01 9 11.01"></polyline>
-          </svg>
-          Tugas
-        </div>
+       <div class="menu-item" onclick="showSection('transfer')">
+  <svg
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="2"
+  >
+    <polyline points="17 1 21 5 17 9"></polyline>
+    <path d="M3 21V5h18"></path>
+    <polyline points="7 23 3 19 7 15"></polyline>
+    <path d="M21 3v14H3"></path>
+  </svg>
+  Transfer List
+</div>
 
         <div class="menu-item" onclick="showSection('profil')">
           <svg
@@ -83,28 +85,83 @@
           </svg>
           Profil
         </div>
+
+<a
+  href="https://wa.me/6285732140929"
+  target="_blank"
+  class="menu-item contact-item"
+>
+  <svg
+    viewBox="0 0 24 24"
+    fill="currentColor"
+    stroke="none"
+    width="24"
+    height="24"
+  >
+    <path
+      d="M12.001 22.001c-5.523 0-10-4.477-10-10s4.477-10 10-10 10 4.477 10 10-4.477 10-10 10zm-3.692-4.148c-.201-.061-1.207-.591-1.393-.653-.186-.062-.321-.092-.456.092-.135.185-.521.653-.637.788-.116.135-.232.15-.433.046-.201-.104-.847-.311-1.614-.995-.598-.535-.997-1.192-1.113-1.386-.116-.194-.001-.3-.099-.485-.097-.186-.217-.468-.317-.698-.1-.229-.001-.194-.071-.33-.07-.135-.558-1.339-.766-1.838-.208-.499-.416-.429-.571-.437-.145-.008-.311-.008-.477-.008-.166 0-.433.061-.655.308-.222.246-.847.839-.847 2.049 0 1.21.871 2.376.999 2.541.127.165 1.708 2.585 4.14 3.689.59.266 1.056.401 1.417.478.583.127 1.116.101 1.533.062.457-.043 1.207-.492 1.392-.958.186-.467.186-.875.129-.958-.057-.083-.201-.128-.423-.234zm-3.004 3.097l-.001-.001c.01-.004.015-.009.025-.013z"
+    ></path>
+  </svg>
+  Komting (WhatsApp)
+</a>
+<a
+  href="https://www.instagram.com/informatics.a24"
+  target="_blank"
+  class="menu-item instagram-item"
+>
+  <svg
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    width="24"
+    height="24"
+  >
+    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+  </svg>
+  @informatics.a24
+</a>
       </div>
 
       <!-- Main Content -->
       <div class="main-content">
         <div class="header">
-          <h1 id="pageTitle">Dashboard</h1>
-          <button class="toggle-btn" onclick="toggleSidebar()">
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              width="20"
-              height="20"
-            >
-              <line x1="3" y1="12" x2="21" y2="12"></line>
-              <line x1="3" y1="6" x2="21" y2="6"></line>
-              <line x1="3" y1="18" x2="21" y2="18"></line>
-            </svg>
-            Menu
-          </button>
-        </div>
+  <h1 id="pageTitle">Dashboard</h1>
+  <div class="header-actions">
+    <button class="dark-mode-toggle" onclick="toggleDarkMode()">
+      <svg
+        id="darkModeIcon"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        width="20"
+        height="20"
+      >
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+      </svg>
+    </button>
+    <button class="toggle-btn" onclick="toggleSidebar()">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        width="20"
+        height="20"
+      >
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+      Menu
+    </button>
+  </div>
+</div>
 
         <!-- Dashboard Section -->
         <div id="dashboardSection">
@@ -199,6 +256,28 @@
             </div>
           </div>
         </div>
+<section class="content-section" id="transfer">
+  <h2 class="section-title">
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2"
+      width="24"
+      height="24"
+      style="vertical-align: middle; margin-right: 10px;"
+    >
+      <polyline points="17 1 21 5 17 9"></polyline>
+      <path d="M3 21V5h18"></path>
+      <polyline points="7 23 3 19 7 15"></polyline>
+      <path d="M21 3v14H3"></path>
+    </svg>
+    Daftar Transfer Mahasiswa
+  </h2>
+
+  <div id="transferListContainer">
+    </div>
+</section>
 
         <!-- Profile Detail Section -->
         <div id="profileDetailSection" class="profile-detail">
@@ -312,7 +391,9 @@
         </div>
       </div>
     </div>
-
+  <footer class="main-footer">
+          &copy; <span id="currentYear">2025</span> jstiam. All rights reserved.
+        </footer>
     <script src="script.js"></script>
   </body>
 </html>

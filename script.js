@@ -1,3 +1,101 @@
+// ... (Data memberData, momentsData, dll.)
+
+// DATA BARU: Transfer List
+const transferData = [
+  {
+    semester: "Semester 1",
+    transfers: [
+      {
+        name: "Jefri",
+        from: "Informatic A24",
+        to: "free agent",
+        type: "OUT",
+      },
+      {
+        name: "Dicky Ahmad Yani",
+        from: "Informatic A24",
+        to: "free agent",
+        type: "OUT",
+      },
+    ],
+  },
+  {
+    semester: "Semester 2",
+    transfers: [
+      {
+        name: "Muhammad Akyas Hubban Leki",
+        from: "Informatic A24",
+        to: "free agent",
+        type: "OUT",
+      },
+      {
+        name: "Safia Giska Eganayasyah",
+        from: "Informatic A24",
+        to: "Informatic D24",
+        type: "OUT",
+      },
+      {
+        name: "Mahrus Yuda Mu'thi",
+        from: "Informatic B24",
+        to: "Informatic A24",
+        type: "IN",
+      },
+      {
+        name: "Farhan Maulana Rofiki",
+        from: "Informatic B24",
+        to: "Informatic A24",
+        type: "IN",
+      },
+      {
+        name: "Arifah Ayu Maulidiyah",
+        from: "Informatic C24",
+        to: "Informatic A24",
+        type: "IN",
+      },
+    ],
+  },
+  {
+    semester: "Semester 3",
+    transfers: [
+      {
+        name: "Ahmad Adi Yoga",
+        from: "Informatic A24",
+        to: "Informatic F23",
+        type: "OUT",
+      },
+      {
+        name: "Arifah Ayu Maulidiyah",
+        from: "Informatic A24",
+        to: "Informatic B24",
+        type: "OUT",
+      },
+      {
+        name: "Fitroh Husnayanti",
+        from: "Informatic A",
+        to: "Informatic F24",
+        type: "OUT",
+      },
+      {
+        name: "Farhan Maulana Rofiki",
+        from: "Informatic A24",
+        to: "free agent",
+        type: "OUT",
+      },
+      {
+        name: "Syakila Farah Dilla",
+        from: "Informatic A24",
+        to: "free agent",
+        type: "OUT",
+      },
+      {
+        name: "Salma",
+        from: "Informatic A24",
+        to: "free agent",
+        type: "OUT",
+      },
+    ],
+  },
+];
 // Data moment/gallery
 const momentsData = [
   {
@@ -29,17 +127,42 @@ const momentsData = [
     id: 4,
     title: "Praktikum Programming Algoritm",
     date: "24 Desember 2024",
-    description: "Final Projek + Laporan Akhir praktikum Programming Algoritm, new jurney has begin!",
+    description:
+      "Final Projek + Laporan Akhir praktikum Programming Algoritm, new jurney has begin!",
     image: "momen/momen4.jpg",
   },
   {
     id: 5,
     title: "Bukber With Hokage",
     date: "13 Maret 2025",
-    description: "Acara bukber kelas Informatic A24 bersama bapak Yon Hokage, Nostalgia Nich!!",
+    description:
+      "Acara bukber kelas Informatic A24 bersama bapak Yon Hokage, Nostalgia Nich!!",
     image: "momen/momen6.jpg",
   },
- 
+  {
+    id: 6,
+    title: "Praktikum Organization And Computer Architecture",
+    date: "05 juni 2025",
+    description:
+      "Final Project and Final Report Praktikum Aorcom ICA24, Cekrekkk!!!",
+    image: "momen/momen7.jpg",
+  },
+  {
+    id: 7,
+    title: "Praktikum Data Structure",
+    date: "09 juni 2025",
+    description:
+      "Last meet praktikum Dastruk with chill asprak, kasih keras boskuhhh!!!",
+    image: "momen/momen8.jpg",
+  },
+  {
+    id: 8,
+    title: "Teknik Area",
+    date: "17 Agustus 2025",
+    description:
+      "Boys ICA24 in Penyambutan Mahasiswa Informatika Angkatan25, Teknik Abiezzz!!!",
+    image: "momen/momen9.jpg",
+  },
 ];
 
 // Data mahasiswa
@@ -55,7 +178,7 @@ const studentsData = [
     id: 2,
     name: "Ahmad Rofiqi Ja`far",
     nim: "2402310004",
-    avatar: "profil/fiki.jpg",
+    avatar: "profil/fiki2.jpg",
     instagram: "iqii______",
   },
   {
@@ -76,8 +199,8 @@ const studentsData = [
     id: 5,
     name: "Ach. Muniri",
     nim: "2402310009",
-    avatar: "https://via.placeholder.com/100/667eea/ffffff?text=AM",
-    instagram: "username1",
+    avatar: "profil/muniri.jpg",
+    instagram: "riri_achmadd",
   },
   {
     id: 6,
@@ -98,7 +221,7 @@ const studentsData = [
     name: "Lailatul Munawwaroh",
     nim: "2402310012",
     avatar: "https://via.placeholder.com/100/764ba2/ffffff?text=LM",
-    instagram: "username1",
+    instagram: "-",
   },
   {
     id: 9,
@@ -153,8 +276,8 @@ const studentsData = [
     id: 16,
     name: "Rizki Nur Amaliah",
     nim: "2402310024",
-    avatar: "https://via.placeholder.com/100/764ba2/ffffff?text=RN",
-    instagram: "username1",
+    avatar: "profil/kiki.jpg",
+    instagram: "_nuramaliah09",
   },
   {
     id: 17,
@@ -174,7 +297,7 @@ const studentsData = [
     id: 19,
     name: "Dandi Prastiyo",
     nim: "2402310028",
-    avatar: "profil/ikrom.jpg",
+    avatar: "profil/ikrom2.jpg",
     instagram: "dndiprsty_",
   },
   {
@@ -202,8 +325,8 @@ const studentsData = [
     id: 23,
     name: "Rizal Muhaimin",
     nim: "2402310035",
-    avatar: "https://via.placeholder.com/100/667eea/ffffff?text=RM",
-    instagram: "username1",
+    avatar: "profil/rizal.jpg",
+    instagram: "rzlmhaimin",
   },
   {
     id: 24,
@@ -299,7 +422,6 @@ const scheduleData = {
       sks: 0,
     },
   ],
-  
 };
 
 // Nama hari dalam bahasa Indonesia
@@ -330,6 +452,37 @@ function toggleSidebar() {
   const mainContent = document.querySelector(".main-content");
   sidebar.classList.toggle("open");
   mainContent.classList.toggle("sidebar-open");
+}
+function toggleDarkMode() {
+  const body = document.body;
+  const icon = document.getElementById("darkModeIcon");
+
+  body.classList.toggle("dark-mode");
+  const isDarkMode = body.classList.contains("dark-mode");
+
+  // Simpan preferensi pengguna ke localStorage
+  localStorage.setItem("darkMode", isDarkMode);
+
+  // Ganti ikon
+  if (isDarkMode) {
+    // Ikon Matahari untuk Light Mode
+    icon.innerHTML = `<circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>`;
+  } else {
+    // Ikon Bulan untuk Dark Mode
+    icon.innerHTML = `<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>`;
+  }
+}
+
+function loadDarkMode() {
+  const isDarkMode = localStorage.getItem("darkMode") === "true";
+  if (isDarkMode) {
+    document.body.classList.add("dark-mode");
+    // Update ikon secara manual saat memuat
+    const icon = document.getElementById("darkModeIcon");
+    if (icon) {
+      icon.innerHTML = `<circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>`;
+    }
+  }
 }
 
 // Search Members
@@ -367,6 +520,53 @@ function backToProfiles() {
   document.getElementById("pageTitle").textContent = "Profil Kelas";
 }
 
+// FUNGSI BARU: Render Transfer List
+function renderTransferList() {
+  const container = document.getElementById("transferListContainer");
+  if (!container) return;
+
+  let htmlContent = '<div class="transfer-list">';
+
+  transferData.forEach((semesterGroup) => {
+    htmlContent += `
+      <div class="semester-group">
+        <div class="semester-header">${semesterGroup.semester}</div>
+        <div class="semester-content">
+    `;
+
+    semesterGroup.transfers.forEach((transfer) => {
+      const typeClass = transfer.type.toLowerCase();
+      let detailText = "";
+
+      if (transfer.type === "OUT") {
+        detailText = `→ ${transfer.to}`;
+      } else if (transfer.type === "IN") {
+        detailText = `${transfer.from} →`;
+      }
+
+      htmlContent += `
+        <div class="transfer-item">
+          <div class="transfer-detail">
+            <span class="transfer-type type-${typeClass}">${transfer.type}</span>
+            <span class="transfer-name">${transfer.name}</span>
+          </div>
+          <div class="transfer-destination">
+            ${detailText}
+          </div>
+        </div>
+      `;
+    });
+
+    htmlContent += `
+        </div>
+      </div>
+    `;
+  });
+
+  htmlContent += "</div>";
+  container.innerHTML = htmlContent;
+}
+
 // Show Section
 function showSection(section) {
   // Update menu items
@@ -379,6 +579,7 @@ function showSection(section) {
   const jadwalSection = document.getElementById("jadwalSection");
   const profilSection = document.getElementById("profilSection");
   const momentSection = document.getElementById("momentSection");
+  const transferSection = document.getElementById("transfer");
   const profileDetailSection = document.getElementById("profileDetailSection");
   const pageTitle = document.getElementById("pageTitle");
 
@@ -387,7 +588,15 @@ function showSection(section) {
   jadwalSection.style.display = "none";
   profilSection.style.display = "none";
   momentSection.style.display = "none";
+  transferSection.style.display = "none";
   profileDetailSection.classList.remove("active");
+
+  const activeMenuItem = document.querySelector(
+    `.menu-item[onclick="showSection('${section}')"]`
+  );
+  if (activeMenuItem) {
+    activeMenuItem.classList.add("active");
+  }
 
   if (section === "dashboard") {
     dashboardSection.style.display = "block";
@@ -402,6 +611,13 @@ function showSection(section) {
   } else if (section === "moment") {
     momentSection.style.display = "block";
     pageTitle.textContent = "Moment Kebersamaan";
+  } else if (section === "transfer") {
+    transferSection.style.display = "block";
+    pageTitle.textContent = "Transfer List";
+    renderTransferList(); // Panggil fungsi rendering data transfer
+  }
+  if (window.innerWidth <= 768) {
+    toggleSidebar();
   }
 }
 
@@ -574,7 +790,10 @@ function renderMomentCards() {
 
 // Initialize when DOM is loaded
 document.addEventListener("DOMContentLoaded", () => {
+  loadDarkMode();
   renderMemberCards();
   renderTodaySchedule();
   renderMomentCards();
+  renderTransferList();
+  showSection("dashboard");
 });
